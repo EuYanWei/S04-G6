@@ -4,12 +4,16 @@ Log activity
 
 | No | Date | Member | Task | Source / search / AI prompt used | Output / GitHub link |
 |----|------|--------|------|----------------------------------|----------------------|
-| 1  |  14/12/2026    |   Ameen  | Created base canva template for the Industry Report documentation  |       Canva                          |        Poster layout   |
-| 2  |  14/12/2026    |   Each member  | Discuss and dividing topic  | - | each part divided |
-| 3  |  14/12/2026    |   Eu Yan Wei  | Finishing reflection part  | Prompted AI to refine the grammar, structure, and flow of my personal reflection based on my UTM Data Engineering learning goals and backend pipeline interests. | Reflection improved by AI (Gemini) |
-| 4  |  14/12/2026    |   Eu Yan Wei  | Write what ORTECH is part  | Searched Google using the keywords 'what ORTECH is' to verify OR Technologies Sdn Bhd's official company profile, core services, and technology stack, and prompted AI to improve grammar. | what ORTECH is |
-| 5  |  16/12/2026    |  Ameen  | Research about speaker's experience  | Searched Google using the keywords 'Muhammad Haziq ORTECH' to find info on the speaker. | Found speaker's linkedin profile |
-| 6  |  16/12/2026    |  Ameen  | Research about speaker's experience  | Searched Google using the keywords 'ORTECH' to find info on the company and the speaker. | Found more info  on ORTECH and the speaker |
-| 7  |  16/12/2026    |  Ameen  | Reflection on the talk  | Wrote the reflection then sent to AI to refine the grammar and to make sure that it met the rubric/requirements | Finished reflection with improved grammar and clarity (refined with Gemini) |
-| 8  |  18/12/2026    |  Eu Yan Wei  | Add log activity link  | - | Log activity added |
-
+| 1 | 14/12/2026 | Ameen | Created base Canva template for the Industry Report documentation. | Canva | Poster layout |
+| 2 | 14/12/2026 | Each member | Discussed and divided the topics among group members. | - | Each part divided |
+| 3 | 14/12/2026 | Eu Yan Wei | Finished the reflection part. | Prompted AI to refine the grammar, structure and flow of my personal reflection based on my UTM Data Engineering learning goals and backend pipeline interests. | Reflection improved by AI (Gemini) |
+| 4 | 14/12/2026 | Eu Yan Wei | Wrote the "What ORTECH Is" section. | Searched Google using the keywords "what ORTECH is" to verify OR Technologies Sdn Bhd's official company profile, core services and technology stack, and prompted AI to improve grammar. | What ORTECH Is |
+| 5 | 15/12/2026 | Norina Safiyyah | Read and reviewed the ORTECH presentation slides to understand the project steps and its key information. | ORTECH presentation slides | Better understanding of the steps to handle data engineering project |
+| 6 | 15/12/2026 | Norina Safiyyah | Prepared a summary of the ORTECH presentation slides by extracting and organising the important information. | ORTECH presentation slides | Summary of the steps to handle data engineering project |
+| 7 | 16/12/2026 | Ameen | Researched the speaker's experience. | Searched Google using the keywords "Muhammad Haziq ORTECH" to find information about the speaker. | Found speaker's LinkedIn profile |
+| 8 | 16/12/2026 | Ameen | Researched the company and speaker's experience. | Searched Google using the keyword "ORTECH" to find information about the company and speaker. | Found more information on ORTECH and the speaker |
+| 9 | 16/12/2026 | Ameen | Wrote the reflection on the talk. | Wrote the reflection and used AI to refine grammar and ensure it met the rubric requirements. | Finished reflection with improved grammar and clarity (Gemini) |
+| 10 | 17/12/2026 | Norina Safiyyah | Edited and improved the Canva template to enhance its visual appearance, layout and overall presentation. | Canva | Improved Industry Report template |
+| 11 | 17/12/2026 | Norina Safiyyah | Added findings and relevant information gathered summary of steps to handle data engineering project into the Canva template. | ORTECH presentation slides, Canva | Steps to handle data engineering project |
+| 12 | 17/12/2026 | Norina Safiyyah | Wrote and added my personal reflection to the Industry Report documentation. | Industry talk materials and personal reflection | Completed personal reflection |
+| 13 | 18/12/2026 | Eu Yan Wei | Added the log activity link. | - | Log activity added |
